@@ -9,4 +9,4 @@ fastapi[all]
 uvicorn
 langchain-pinecone
 pypdf
--e .
+langchain_groq
